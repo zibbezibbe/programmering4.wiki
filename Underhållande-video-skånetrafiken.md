@@ -1,0 +1,7 @@
+Vi har också börjat utforma en stop-motion video som är tänkt att ha ett mer underhållande syfte och spelas på bägge skärmarna lite då och då, kanske framförallt på mindre attraktiva tider för kollektivtrafik och även nätter. Tanken kom då vi pratade om att utforma en av skärmarna efter übers taxikarta där man kan se bilen komma åkandes på en karta. Vi kom överens om att det var ett mycket trevligt interface för att se exakt var bussarna befinner sig. Det föll dock på svårigheten att programmera med hjälp av bussarnas gps-positioner. Något som inte finns i skånetrafikens API. Men vi bestämde oss istället på att ta en mer lekfull riktning med idéen. Vi har byggt en liten grön buss som just nu är linje 5. Denna tänkte vi filma när den kör runt sin lilla rutt på en karta som vi ritar där stationer poppar upp lite då och då. Kanske kan konceptet fånga en del blickar och skulle man göra det på fler linjer så kan det även fungera i ett lärosyfte då man ser exakt vilka stationer bussarna kör förbi.
+
+![](https://scontent.xx.fbcdn.net/hphotos-xap1/v/t35.0-12/12596594_10153589030683095_1742704332_o.jpg?oh=dd35785cf8ad854b2a8f423561a8d751&oe=56EF1731) 
+
+![](https://scontent.xx.fbcdn.net/hphotos-xfp1/v/t35.0-12/12873428_10153589030903095_938015845_o.jpg?oh=1e270686c4c1f424e3634883d479c930&oe=56EE2A66)
+
+![](https://scontent.xx.fbcdn.net/hphotos-xft1/v/t35.0-12/12325917_10153589031308095_240602802_o.jpg?oh=abe5842172842420f4b8d44608ab21ec&oe=56EE0E9F)
